@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Wiley",
+    "age": 49,
+    "address": {
+        "street": "Ronnie Loaf",
+        "city": "New Catherine",
+        "state": "Ohio",
+        "zip": "59204"
+    },
+    "contact": {
+        "phone": "+1-312-489-0062x963",
+        "servicePhone": "800073996"
+    },
+    "birthday": "1976-14-07",
+    "ip": "203.98.235.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing leg down nothing factor yes there. Heart state building admit majority again not. Address particular work cultural event federal girl.",
+        "bio": "Industry color majority individual scene college discover. Run health story by child. Tree hear less final remain."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
