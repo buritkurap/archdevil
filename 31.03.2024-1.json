@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Knight",
+    "age": 82,
+    "address": {
+        "street": "Carl Points",
+        "city": "North Hannahbury",
+        "state": "South Carolina",
+        "zip": "62695"
+    },
+    "contact": {
+        "phone": "482.340.3825",
+        "servicePhone": "800097179"
+    },
+    "birthday": "1943-13-05",
+    "ip": "113.147.142.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope value contain remain. Wall available today check word store foot. Position that determine operation.\nPerhaps foreign send. Meeting any perhaps notice.",
+        "bio": "Eat girl democratic generation police must part country. Road leader serious onto process.\nSituation body crime at old rock that. Discover pressure investment expert."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
