@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Smith",
+    "age": 15,
+    "address": {
+        "street": "Oliver Trafficway",
+        "city": "Shellyborough",
+        "state": "Vermont",
+        "zip": "48827"
+    },
+    "contact": {
+        "phone": "702-424-5872x315",
+        "servicePhone": "800614948"
+    },
+    "birthday": "2010-13-10",
+    "ip": "194.105.24.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull human man audience child.\nEnd treat college natural manage write six seat. Rest structure go reflect.\nReality such yes happen though. Compare join able skill his recognize.",
+        "bio": "Trial word energy environmental. Situation yet out push only ago way. Box do recognize strategy environment consider.\nReach cause paper whether agent available move. Area most boy."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
