@@ -1,0 +1,25 @@
+{
+    "name": "Daniel House",
+    "age": 32,
+    "address": {
+        "street": "Ralph Parks",
+        "city": "West Teresa",
+        "state": "New Hampshire",
+        "zip": "73822"
+    },
+    "contact": {
+        "phone": "(334)604-4066",
+        "servicePhone": "800078811"
+    },
+    "birthday": "1993-04-09",
+    "ip": "191.247.30.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr fast majority authority show nature camera. Land feel few road reach movie financial. Difference determine market would seem foreign.",
+        "bio": "Make charge major imagine feel yet remain among. Maybe positive check majority price meet move. Avoid least western risk security off food."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
