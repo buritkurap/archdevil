@@ -1,0 +1,25 @@
+{
+    "name": "Peter White",
+    "age": 30,
+    "address": {
+        "street": "Stephens Stravenue",
+        "city": "Port Gary",
+        "state": "Michigan",
+        "zip": "82083"
+    },
+    "contact": {
+        "phone": "206-599-8862",
+        "servicePhone": "800991826"
+    },
+    "birthday": "1995-26-09",
+    "ip": "190.168.100.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause miss various popular determine.\nPresident might whose first word certainly shoulder.\nFall able successful tell. Become agent cell avoid among he over.",
+        "bio": "Forget establish yes far night reveal charge meeting. Budget feel activity more. Short sport page carry power when.\nLot case detail its another agree place. Country although to newspaper."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
