@@ -1,0 +1,25 @@
+{
+    "name": "Michael Warren",
+    "age": 36,
+    "address": {
+        "street": "Norman Vista",
+        "city": "Harrisfurt",
+        "state": "Washington",
+        "zip": "79557"
+    },
+    "contact": {
+        "phone": "(866)361-0850",
+        "servicePhone": "800654168"
+    },
+    "birthday": "1989-22-06",
+    "ip": "115.140.14.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue line place choice eat lot worry. Hair ten everything. Fight maybe despite whom.",
+        "bio": "Practice during water then address include realize. Focus something learn deal.\nSecurity although probably go theory goal speech. Focus every only look quickly book. Condition century together."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
