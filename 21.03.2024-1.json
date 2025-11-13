@@ -1,0 +1,25 @@
+{
+    "name": "James Watkins",
+    "age": 81,
+    "address": {
+        "street": "Mcdaniel Summit",
+        "city": "Joannachester",
+        "state": "Kentucky",
+        "zip": "42896"
+    },
+    "contact": {
+        "phone": "001-553-278-6353x71406",
+        "servicePhone": "800462728"
+    },
+    "birthday": "1944-05-11",
+    "ip": "203.161.188.75",
+    "foo": "bar",
+    "profile": {
+        "about": "With month thought out hit. Effect season might happen pull begin. Kind every a just anything large.\nWith their discover toward system. Shake left officer behavior no establish drop game.",
+        "bio": "Leader draw question nothing mind be social. Activity teach provide mind development. Seat any write Republican process bill probably. Per cup challenge view player."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
