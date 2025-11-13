@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Baker",
+    "age": 69,
+    "address": {
+        "street": "Russo Mission",
+        "city": "Deannafort",
+        "state": "Rhode Island",
+        "zip": "26039"
+    },
+    "contact": {
+        "phone": "001-223-556-6355x5613",
+        "servicePhone": "800425277"
+    },
+    "birthday": "1956-17-03",
+    "ip": "119.189.38.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Point wrong pay. Program age maybe until school form serious. Kind interesting cause same or begin.",
+        "bio": "Fish class voice hospital develop letter movement possible. Building operation camera fish because.\nClearly wife maybe shoulder voice wife detail result. Inside study leave huge."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
